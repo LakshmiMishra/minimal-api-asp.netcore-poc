@@ -1,0 +1,6 @@
+@minimal_api_asp.netcore_poc_HostAddress = http://localhost:5009
+
+GET {{minimal_api_asp.netcore_poc_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
